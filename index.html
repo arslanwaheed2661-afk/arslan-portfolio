@@ -11,14 +11,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0a0a0a;
-    --bg-card: #141414;
-    --bg-card-hover: #1c1c1c;
-    --accent: #ffb703;
-    --accent-light: #ffd166;
-    --text: #f0f0f0;
-    --text-dim: #a0a0a0;
-    --border: #222;
+    --bg: #060b13;
+    --bg-card: #0d1624;
+    --bg-card-hover: #132238;
+    --accent: #00e5ff;
+    --accent-light: #67e8f9;
+    --text: #f1f5f9;
+    --text-dim: #94a3b8;
+    --border: #1e293b;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -47,7 +47,7 @@
     position: absolute;
     top: -30%; right: -10%;
     width: 550px; height: 550px;
-    background: radial-gradient(circle, rgba(255,183,3,0.15), transparent 70%);
+    background: radial-gradient(circle, rgba(0,229,255,0.18), transparent 70%);
     border-radius: 50%;
     pointer-events: none;
   }
@@ -66,15 +66,15 @@
     border-radius: 50%;
     object-fit: cover;
     border: 5px solid var(--accent);
-    box-shadow: 0 0 60px rgba(255,183,3,0.35);
+    box-shadow: 0 0 60px rgba(0,229,255,0.35);
     position: relative; z-index: 2;
-    background: #1a1a1a;
+    background: #132238;
   }
   .hero-photo::after {
     content: '';
     position: absolute; inset: -14px;
     border-radius: 50%;
-    border: 1px dashed rgba(255,183,3,0.45);
+    border: 1px dashed rgba(0,229,255,0.5);
     animation: spin 20s linear infinite;
   }
   @keyframes spin { to { transform: rotate(360deg); } }
@@ -83,14 +83,20 @@
   .hero-badge {
     display: inline-flex; align-items: center; gap: 8px;
     padding: 6px 14px;
-    background: rgba(255,183,3,0.15);
+    background: rgba(0,229,255,0.12);
     color: var(--accent);
-    border: 1px solid rgba(255,183,3,0.3);
+    border: 1px solid rgba(0,229,255,0.35);
     border-radius: 20px;
     font-size: 13px; font-weight: 600;
     margin-bottom: 16px;
   }
-  .hero-badge img { width: 22px; height: 22px; object-fit: contain; }
+  .hero-badge img {
+    width: 24px; height: 24px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 50%;
+    padding: 2px;
+  }
   .hero h1 {
     font-size: clamp(2.2rem, 5vw, 3.6rem);
     font-weight: 800; line-height: 1.1;
@@ -118,8 +124,16 @@
     font-weight: 600; font-size: 0.95rem;
     transition: .3s; cursor: pointer; border: none;
   }
-  .btn-primary { background: var(--accent); color: #000; }
-  .btn-primary:hover { background: var(--accent-light); transform: translateY(-2px); color:#000; }
+  .btn-primary {
+    background: var(--accent);
+    color: #041018;
+    box-shadow: 0 0 20px rgba(0,229,255,0.35);
+  }
+  .btn-primary:hover {
+    background: var(--accent-light);
+    transform: translateY(-2px);
+    color: #041018;
+  }
   .btn-outline { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
   .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
 
@@ -177,12 +191,13 @@
     border-color: var(--accent);
     background: var(--bg-card-hover);
     transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0,229,255,0.12);
   }
   .skill-icon {
     width: 44px; height: 44px;
     border-radius: 10px;
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(0,229,255,0.08);
+    border: 1px solid rgba(0,229,255,0.2);
     display: flex; align-items: center; justify-content: center;
     flex-shrink: 0; padding: 8px;
   }
@@ -212,8 +227,8 @@
   .tool-tags { display: flex; flex-wrap: wrap; gap: 10px; }
   .tool-tag {
     display: inline-flex; align-items: center; gap: 8px;
-    background: rgba(255,183,3,0.08);
-    border: 1px solid rgba(255,183,3,0.25);
+    background: rgba(0,229,255,0.08);
+    border: 1px solid rgba(0,229,255,0.25);
     color: var(--text);
     padding: 6px 12px; border-radius: 8px;
     font-size: 0.82rem; font-weight: 500;
@@ -242,6 +257,7 @@
     background: #ffffff; border-radius: 10px; height: 80px;
     display: flex; align-items: center; justify-content: center;
     padding: 10px 14px; margin-bottom: 14px; overflow: hidden;
+    border: 1px solid rgba(0,229,255,0.25);
   }
   .logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .brand-card h3 { color: var(--accent); font-size: 1.05rem; margin-bottom: 4px; font-weight: 600; }
@@ -257,7 +273,7 @@
   .timeline-item::before {
     content: ''; position: absolute; left: 6px; top: 6px;
     width: 14px; height: 14px; background: var(--accent); border-radius: 50%;
-    box-shadow: 0 0 0 4px rgba(255,183,3,0.2);
+    box-shadow: 0 0 0 4px rgba(0,229,255,0.2);
   }
   .timeline-head {
     display: flex; align-items: center; gap: 12px;
@@ -266,6 +282,7 @@
   .timeline-logo {
     width: 48px; height: 48px; background: #fff;
     border-radius: 8px; padding: 4px; object-fit: contain; flex-shrink: 0;
+    border: 1px solid rgba(0,229,255,0.25);
   }
   .timeline-item h3 { font-size: 1.12rem; font-weight: 600; }
   .timeline-company { color: var(--accent); font-size: 0.95rem; font-weight: 500; display: block; }
@@ -298,7 +315,10 @@
     color: var(--text-dim); font-size: 0.85rem;
     border-top: 1px solid var(--border);
   }
-  footer .mascot { width: 34px; height: 34px; vertical-align: middle; margin-right: 6px; }
+  footer .mascot {
+    width: 34px; height: 34px; vertical-align: middle; margin-right: 6px;
+    background: #fff; border-radius: 50%; padding: 2px;
+  }
 
   @media (max-width: 768px) {
     .hero-inner { flex-direction: column; text-align: center; gap: 36px; }
@@ -317,7 +337,7 @@
 <header class="hero">
   <div class="hero-inner">
     <div class="hero-photo">
-      <img src="photo.jpg" alt="Arslan Waheed" onerror="this.src='https://via.placeholder.com/260/ffb703/000000?text=ARSLAN'">
+      <img src="photo.jpg" alt="Arslan Waheed" onerror="this.src='https://via.placeholder.com/260/00e5ff/041018?text=ARSLAN'">
     </div>
     <div class="hero-text">
       <span class="hero-badge">
