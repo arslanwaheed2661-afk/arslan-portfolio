@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arslan Waheed — Social Media & E-Commerce Manager</title>
+<meta name="description" content="Arslan Waheed — 7+ Years Experience in Social Media, E-Commerce, AI Marketing, Meta/Google/TikTok Ads & Shopify AI Stores.">
+<link rel="icon" type="image/png" href="dino.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --bg-card: #141414;
+    --bg-card-hover: #1c1c1c;
+    --accent: #ffb703;
+    --accent-light: #ffd166;
+    --text: #f0f0f0;
+    --text-dim: #a0a0a0;
+    --border: #222;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+  a { color: var(--accent); text-decoration: none; transition: .2s; }
+  a:hover { color: var(--accent-light); }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -30%; right: -10%;
+    width: 550px; height: 550px;
+    background: radial-gradient(circle, rgba(255,183,3,0.15), transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .hero-photo { position: relative; flex-shrink: 0; }
+  .hero-photo img {
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--accent);
+    box-shadow: 0 0 60px rgba(255,183,3,0.35);
+    position: relative; z-index: 2;
+    background: #1a1a1a;
+  }
+  .hero-photo::after {
+    content: '';
+    position: absolute; inset: -14px;
+    border-radius: 50%;
+    border: 1px dashed rgba(255,183,3,0.45);
+    animation: spin 20s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .hero-text { flex: 1; min-width: 280px; }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 6px 14px;
+    background: rgba(255,183,3,0.15);
+    color: var(--accent);
+    border: 1px solid rgba(255,183,3,0.3);
+    border-radius: 20px;
+    font-size: 13px; font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .hero-badge img { width: 22px; height: 22px; object-fit: contain; }
+  .hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.6rem);
+    font-weight: 800; line-height: 1.1;
+    margin-bottom: 12px; letter-spacing: -0.02em;
+  }
+  .hero h1 span { color: var(--accent); }
+  .hero-tagline {
+    color: var(--text-dim);
+    font-size: 1.1rem;
+    margin-bottom: 18px;
+    max-width: 540px;
+  }
+  .hero-meta {
+    color: var(--text-dim);
+    font-size: 0.95rem;
+    margin-bottom: 26px;
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 14px 28px; border-radius: 10px;
+    font-weight: 600; font-size: 0.95rem;
+    transition: .3s; cursor: pointer; border: none;
+  }
+  .btn-primary { background: var(--accent); color: #000; }
+  .btn-primary:hover { background: var(--accent-light); transform: translateY(-2px); color:#000; }
+  .btn-outline { background: transparent; color: var(--text); border: 1.5px solid var(--border); }
+  .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* SECTIONS */
+  section { padding: 85px 0; border-top: 1px solid var(--border); }
+  .section-header { text-align: center; margin-bottom: 48px; }
+  .section-label {
+    color: var(--accent); font-size: 0.82rem; font-weight: 600;
+    letter-spacing: 2px; text-transform: uppercase;
+    margin-bottom: 8px; display: block;
+  }
+  .section-title {
+    font-size: clamp(1.7rem, 4vw, 2.4rem);
+    font-weight: 700; letter-spacing: -0.02em;
+  }
+
+  /* ABOUT + STATS */
+  .about-text {
+    max-width: 800px; margin: 0 auto; text-align: center;
+    color: var(--text-dim); font-size: 1.05rem;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 18px; margin-top: 44px;
+    max-width: 850px; margin-left: auto; margin-right: auto;
+  }
+  .stat {
+    text-align: center; padding: 24px 16px;
+    background: var(--bg-card);
+    border-radius: 12px; border: 1px solid var(--border);
+  }
+  .stat-number { font-size: 2rem; font-weight: 800; color: var(--accent); line-height: 1; }
+  .stat-label { color: var(--text-dim); font-size: 0.85rem; margin-top: 8px; }
+
+  /* SKILLS WITH LOGOS */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+    max-width: 1050px;
+    margin: 0 auto;
+  }
+  .skill-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    transition: .3s;
+  }
+  .skill-card:hover {
+    border-color: var(--accent);
+    background: var(--bg-card-hover);
+    transform: translateY(-4px);
+  }
+  .skill-icon {
+    width: 44px; height: 44px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0; padding: 8px;
+  }
+  .skill-icon img { width: 100%; height: 100%; object-fit: contain; }
+  .skill-icon .fallback-emoji { font-size: 1.3rem; }
+  .skill-info h4 { font-size: 0.95rem; font-weight: 600; color: var(--text); line-height: 1.3; }
+  .skill-info span { font-size: 0.78rem; color: var(--text-dim); }
+
+  /* AI & TOOLS */
+  .tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 18px;
+    max-width: 1050px;
+    margin: 0 auto;
+  }
+  .tool-group {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    transition: .3s;
+  }
+  .tool-group:hover { border-color: var(--accent); transform: translateY(-3px); }
+  .tool-group h3 { color: var(--accent); font-size: 1rem; margin-bottom: 14px; font-weight: 600; }
+  .tool-group p { color: var(--text-dim); font-size: 0.92rem; line-height: 1.6; }
+  .tool-tags { display: flex; flex-wrap: wrap; gap: 10px; }
+  .tool-tag {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,183,3,0.08);
+    border: 1px solid rgba(255,183,3,0.25);
+    color: var(--text);
+    padding: 6px 12px; border-radius: 8px;
+    font-size: 0.82rem; font-weight: 500;
+  }
+  .tool-tag img { width: 18px; height: 18px; object-fit: contain; }
+
+  /* BRANDS */
+  .brands-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 18px;
+  }
+  .brand-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px; padding: 20px;
+    transition: .3s;
+    display: flex; flex-direction: column;
+  }
+  .brand-card:hover {
+    border-color: var(--accent);
+    background: var(--bg-card-hover);
+    transform: translateY(-4px);
+  }
+  .logo-box {
+    background: #ffffff; border-radius: 10px; height: 80px;
+    display: flex; align-items: center; justify-content: center;
+    padding: 10px 14px; margin-bottom: 14px; overflow: hidden;
+  }
+  .logo-box img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .brand-card h3 { color: var(--accent); font-size: 1.05rem; margin-bottom: 4px; font-weight: 600; }
+  .brand-card p { color: var(--text-dim); font-size: 0.88rem; }
+
+  /* TIMELINE */
+  .timeline { max-width: 780px; margin: 0 auto; position: relative; }
+  .timeline::before {
+    content: ''; position: absolute; left: 12px; top: 0; bottom: 0;
+    width: 2px; background: linear-gradient(to bottom, var(--accent), transparent);
+  }
+  .timeline-item { padding-left: 44px; padding-bottom: 40px; position: relative; }
+  .timeline-item::before {
+    content: ''; position: absolute; left: 6px; top: 6px;
+    width: 14px; height: 14px; background: var(--accent); border-radius: 50%;
+    box-shadow: 0 0 0 4px rgba(255,183,3,0.2);
+  }
+  .timeline-head {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 6px; flex-wrap: wrap;
+  }
+  .timeline-logo {
+    width: 48px; height: 48px; background: #fff;
+    border-radius: 8px; padding: 4px; object-fit: contain; flex-shrink: 0;
+  }
+  .timeline-item h3 { font-size: 1.12rem; font-weight: 600; }
+  .timeline-company { color: var(--accent); font-size: 0.95rem; font-weight: 500; display: block; }
+  .timeline-date { color: var(--text-dim); font-size: 0.82rem; margin-bottom: 8px; display: block; }
+  .timeline-item p { color: var(--text-dim); font-size: 0.94rem; }
+
+  /* CONTACT */
+  .contact { text-align: center; }
+  .contact-cards {
+    display: flex; justify-content: center; gap: 16px;
+    flex-wrap: wrap; margin-top: 30px;
+  }
+  .contact-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 14px; padding: 26px 30px;
+    min-width: 230px; transition: .3s;
+  }
+  .contact-card:hover { border-color: var(--accent); transform: translateY(-4px); }
+  .contact-icon { font-size: 1.7rem; margin-bottom: 10px; display: block; }
+  .contact-card h4 {
+    font-size: 0.78rem; color: var(--text-dim);
+    text-transform: uppercase; letter-spacing: 1px;
+    margin-bottom: 8px; font-weight: 500;
+  }
+  .contact-card a, .contact-card span { font-size: 0.98rem; font-weight: 600; word-break: break-word; }
+
+  footer {
+    text-align: center; padding: 36px 20px;
+    color: var(--text-dim); font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+  }
+  footer .mascot { width: 34px; height: 34px; vertical-align: middle; margin-right: 6px; }
+
+  @media (max-width: 768px) {
+    .hero-inner { flex-direction: column; text-align: center; gap: 36px; }
+    .hero-photo img { width: 200px; height: 200px; }
+    .hero-tagline { margin: 0 auto 18px; }
+    .hero-meta { justify-content: center; }
+    .hero-buttons { justify-content: center; }
+    section { padding: 60px 0; }
+    .contact-card { min-width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-photo">
+      <img src="photo.jpg" alt="Arslan Waheed" onerror="this.src='https://via.placeholder.com/260/ffb703/000000?text=ARSLAN'">
+    </div>
+    <div class="hero-text">
+      <span class="hero-badge">
+        <img src="dino.png" alt="Mascot" onerror="this.style.display='none'">
+        ✦ 7+ Years Experience · 12+ Brands
+      </span>
+      <h1>Arslan <span>Waheed</span></h1>
+      <p class="hero-tagline">
+        Social Media & E-Commerce Manager — Meta/Google/TikTok/Snapchat Ads,
+        AI Shopify Stores, Team Leadership, aur Business Growth Specialist.
+      </p>
+      <div class="hero-meta">
+        <span>📍 Lahore, Pakistan</span>
+        <span>🎂 24 Years</span>
+        <span>📱 0310 4502661</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="https://wa.me/923104502661" target="_blank" class="btn btn-primary">WhatsApp Me →</a>
+        <a href="#experience" class="btn btn-outline">View Experience</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">About Me</span>
+      <h2 class="section-title">Who I Am</h2>
+    </div>
+    <p class="about-text">
+      Main ek Social Media aur E-Commerce professional hoon with <strong>7+ years of experience</strong>.
+      Maine Chinese E-Commerce, Live Broadcast Talent Agency, Hyundai, BIGO Live, Electronics brands
+      (Ditron, Farooq Electronics), aur FMCG (Islamic Honey Center Lahore + Wildbee Honey UAE) ke saath
+      kaam kiya hai. Main teams lead karta hoon, AI-powered Shopify stores banata hoon, aur Meta,
+      Google, TikTok & Snapchat Ads se business growth drive karta hoon.
+    </p>
+    <div class="stats">
+      <div class="stat"><div class="stat-number">7+</div><div class="stat-label">Years Experience</div></div>
+      <div class="stat"><div class="stat-number">12+</div><div class="stat-label">Brands Worked With</div></div>
+      <div class="stat"><div class="stat-number">10+</div><div class="stat-label">Team Members Led</div></div>
+      <div class="stat"><div class="stat-number">24</div><div class="stat-label">Age / Young & Driven</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">What I Do</span>
+      <h2 class="section-title">Core Skills & Ads Platforms</h2>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/meta/0081FB" alt="Meta Ads"></div>
+        <div class="skill-info"><h4>Meta Ads</h4><span>Facebook & Instagram Ads</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/googleads/4285F4" alt="Google Ads"></div>
+        <div class="skill-info"><h4>Google Ads</h4><span>Search · Display · PMax</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/tiktok/ffffff" alt="TikTok Ads"></div>
+        <div class="skill-info"><h4>TikTok Ads</h4><span>Short Video Campaigns</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/snapchat/FFFC00" alt="Snapchat Ads"></div>
+        <div class="skill-info"><h4>Snapchat Ads</h4><span>Gen-Z & Youth Reach</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/shopify/96BF48" alt="Shopify AI"></div>
+        <div class="skill-info"><h4>Shopify Store AI</h4><span>AI Store Setup & Management</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/googleanalytics/F9AB00" alt="GA4 & Pixel"></div>
+        <div class="skill-info"><h4>Pixel / GA4 Tracking</h4><span>Data Tracking & Analytics</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><span class="fallback-emoji">⚡</span></div>
+        <div class="skill-info"><h4>AI Workflow</h4><span>Automation & Prompting</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt="Business Presentation"></div>
+        <div class="skill-info"><h4>Business Presentation</h4><span>Pitch Decks & Reports</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Social Media"></div>
+        <div class="skill-info"><h4>Social Media Marketing</h4><span>Content Strategy & Growth</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><span class="fallback-emoji">🛒</span></div>
+        <div class="skill-info"><h4>E-Commerce Management</h4><span>Store Ops & Product Listings</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><span class="fallback-emoji">👥</span></div>
+        <div class="skill-info"><h4>Team Leadership</h4><span>10+ Member Team Lead</span></div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><span class="fallback-emoji">📈</span></div>
+        <div class="skill-info"><h4>Business Growth</h4><span>Target Achievement & Scale</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AI TOOLS & TECH STACK -->
+<section id="tools">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">My Arsenal</span>
+      <h2 class="section-title">AI Tools & Tech Stack</h2>
+    </div>
+    <div class="tools-grid">
+
+      <div class="tool-group">
+        <h3>🤖 AI Video Tools</h3>
+        <div class="tool-tags">
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/google/4285F4" alt=""> Google Flow</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/openai/10A37F" alt=""> Higgsfield</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/openai/ffffff" alt=""> Sora</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/meta/0081FB" alt=""> Muse AI</span>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3>🎨 AI Image Tools</h3>
+        <div class="tool-tags">
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt=""> Canva</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/openai/10A37F" alt=""> ChatGPT</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt=""> Gemini</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/qwen/615CED" alt=""> Qwen</span>
+          <span class="tool-tag">✨ Hola AI</span>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3>🔍 AI Research Tools</h3>
+        <div class="tool-tags">
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/openai/10A37F" alt=""> ChatGPT</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/deepseek/4D6BFE" alt=""> DeepSeek</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/x/ffffff" alt=""> Grok</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" alt=""> Gemini</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/claude/D97757" alt=""> Claude</span>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3>🌐 Web & Hosting</h3>
+        <div class="tool-tags">
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/shopify/96BF48" alt=""> Shopify</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/wordpress/21759B" alt=""> WordPress</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/hostinger/673DE6" alt=""> Hostinger</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/github/ffffff" alt=""> GitHub</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/vercel/ffffff" alt=""> Vercel</span>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3>📈 Ads & Analytics</h3>
+        <div class="tool-tags">
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/meta/0081FB" alt=""> Meta Ads</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/googleads/4285F4" alt=""> Google Ads</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/tiktok/ffffff" alt=""> TikTok Ads</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/snapchat/FFFC00" alt=""> Snapchat Ads</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/googleanalytics/F9AB00" alt=""> Pixel & GA4</span>
+        </div>
+      </div>
+
+      <div class="tool-group">
+        <h3>⚡ AI Workflow & Automation</h3>
+        <div class="tool-tags">
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/shopify/96BF48" alt=""> Shopify Store AI</span>
+          <span class="tool-tag">⚡ AI Workflow</span>
+          <span class="tool-tag"><img src="https://cdn.simpleicons.org/canva/00C4CC" alt=""> Business Presentation</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Portfolio</span>
+      <h2 class="section-title">Brands & Companies</h2>
+    </div>
+    <div class="brands-grid">
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-islamic-honey.png" alt="Islamic Honey Center"></div>
+        <h3>Islamic Honey Center</h3>
+        <p>Social Media Marketing Manager · Lahore (2026)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-wildbee.png" alt="Wildbee Honey"></div>
+        <h3>Wildbee Honey</h3>
+        <p>UAE International Project · AI Marketing & Growth (2026)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-farooq.png" alt="Farooq Electronics"></div>
+        <h3>Farooq Electronics</h3>
+        <p>E-Commerce Team Lead · Target Achievement (2025)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-ditron.png" alt="Ditron"></div>
+        <h3>Ditron</h3>
+        <p>Electronic Brand · E-Commerce Team Lead (2025)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-syb.png" alt="SYB Business Ecosystem"></div>
+        <h3>SYB Business Ecosystem</h3>
+        <p>Social Media Manager & Team Lead · 10-Member Team (2024)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-lucian.png" alt="Morgan Lucian Preferred"></div>
+        <h3>Morgan Lucian Preferred</h3>
+        <p>Chinese E-Commerce & Live Broadcast Talent Agency (2017)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="logo-hyundai.png" alt="Hyundai"></div>
+        <h3>Hyundai</h3>
+        <p>Office Management · Documents · Reception (2019)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><span style="font-weight:800; color:#111; font-size:1.1rem;">BIGO LIVE</span></div>
+        <h3>BIGO Live</h3>
+        <p>Social Media & Talent Agency · Islamabad Remote (2021)</p>
+      </div>
+
+      <div class="brand-card">
+        <div class="logo-box"><img src="dino.png" alt="Arslan Mascot"></div>
+        <h3>+ 4 More Brands</h3>
+        <p>Total 12+ Brands Across E-Commerce, Retail & Tech</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WORK TIMELINE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Journey</span>
+      <h2 class="section-title">Work Timeline</h2>
+    </div>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="logo-islamic-honey.png" alt="Islamic Honey">
+          <div>
+            <h3>Social Media Marketing Manager + Remote AI & Ads Specialist</h3>
+            <span class="timeline-company">Islamic Honey Center, Lahore · Wildbee Honey UAE · Remote</span>
+          </div>
+        </div>
+        <span class="timeline-date">2026 – Present</span>
+        <p>Social Media Marketing Manager at Islamic Honey Center Lahore; leading upcoming Wildbee Honey UAE project. Remote AI Shopify store setup, web/AI marketing, Meta Ads, Google Ads, Pixel & GA4 tracking.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="logo-farooq.png" alt="Farooq Electronics">
+          <div>
+            <h3>E-Commerce Team Lead</h3>
+            <span class="timeline-company">Farooq Electronics</span>
+          </div>
+        </div>
+        <span class="timeline-date">2025</span>
+        <p>E-commerce team lead; overall store operations managed aur sales targets achieve kiye.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="logo-ditron.png" alt="Ditron">
+          <div>
+            <h3>E-Commerce Team Lead</h3>
+            <span class="timeline-company">Ditron (Electronic Brand)</span>
+          </div>
+        </div>
+        <span class="timeline-date">2025</span>
+        <p>All-over team lead for the electronic brand; E-commerce operations, product listings aur team coordination handle ki.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="logo-syb.png" alt="SYB">
+          <div>
+            <h3>Social Media Manager & Team Lead</h3>
+            <span class="timeline-company">SYB Business Ecosystem</span>
+          </div>
+        </div>
+        <span class="timeline-date">2024</span>
+        <p>Led a 10-member team, defined workflows, team training di aur business growth drive kiya.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="dino.png" alt="BIGO Live">
+          <div>
+            <h3>Social Media & Talent Agency Operations</h3>
+            <span class="timeline-company">BIGO Live · Islamabad (Remote)</span>
+          </div>
+        </div>
+        <span class="timeline-date">2021</span>
+        <p>Social media management aur live broadcast talent agency operations remotely handle kiye.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="logo-hyundai.png" alt="Hyundai">
+          <div>
+            <h3>Office Management & Reception</h3>
+            <span class="timeline-company">Hyundai</span>
+          </div>
+        </div>
+        <span class="timeline-date">2019</span>
+        <p>Office management, document handling, aur front-desk reception duties.</p>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-head">
+          <img class="timeline-logo" src="logo-lucian.png" alt="Morgan Lucian Preferred">
+          <div>
+            <h3>E-Commerce & Live Broadcast Talent Agency</h3>
+            <span class="timeline-company">Morgan Lucian Preferred</span>
+          </div>
+        </div>
+        <span class="timeline-date">2017</span>
+        <p>Chinese E-commerce company aur live broadcast talent agency ke saath foundational experience.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW I WORK (SOLO + TEAM) -->
+<section id="how-i-work">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Working Model</span>
+      <h2 class="section-title">How I Work</h2>
+    </div>
+    <div class="tools-grid">
+      <div class="tool-group">
+        <h3>🚀 Solo Execution</h3>
+        <p>
+          Strategy, E-Commerce store setup, AI workflow, Meta/Google/TikTok Ads,
+          Pixel & GA4 tracking, aur reporting — one point of contact ke saath end-to-end handle.
+        </p>
+      </div>
+      <div class="tool-group">
+        <h3>👥 With My Team</h3>
+        <p>
+          Bade projects ke liye 10+ member team lead karta hoon — content, design,
+          store operations, aur campaign execution coordinated tareeqe se deliver.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE BRAND REPORT -->
+<section id="brand-report">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Free Audit</span>
+      <h2 class="section-title">Get a Free Brand Report</h2>
+    </div>
+    <div style="max-width:620px; margin:0 auto; text-align:center; background:var(--bg-card); border:1px solid var(--border); border-radius:14px; padding:32px;">
+      <p style="color:var(--text-dim); margin-bottom:20px;">
+        Apne brand ka free Social Media, E-Commerce & Ads audit hasil karein.
+        Main aap ko batata hoon ke growth ke liye kya improve karna chahiye.
+      </p>
+      <a href="https://wa.me/923104502661?text=Hi%20Arslan%2C%20mujhe%20free%20brand%20report%20chahiye" target="_blank" class="btn btn-primary">
+        WhatsApp Par Free Report Lein →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Let's Talk</span>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+    <div class="contact-cards">
+      <div class="contact-card">
+        <span class="contact-icon">📱</span>
+        <h4>WhatsApp / Call</h4>
+        <a href="https://wa.me/923104502661" target="_blank">0310 4502661</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">✉️</span>
+        <h4>Email</h4>
+        <a href="mailto:ak4790092@gmail.com">ak4790092@gmail.com</a>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon">📍</span>
+        <h4>Location</h4>
+        <span>Lahore, Pakistan</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>
+    <img class="mascot" src="dino.png" alt="Mascot" onerror="this.style.display='none'">
+    © 2026 Arslan Waheed — All Rights Reserved
+  </p>
+  <p style="margin-top:8px; font-size:0.8rem;">Social Media & E-Commerce Manager · Lahore, Pakistan</p>
+</footer>
+
+</body>
+</html>
